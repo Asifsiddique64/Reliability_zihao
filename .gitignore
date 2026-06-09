@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model weights & training outputs
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+work_dirs/
+pretrained/
+runs/
+checkpoints/
+checkpoint/
+
+# Inference / atlas artifacts
+*.pkl
+*.pickle
+tools/Atlas/Results/
+**/Atlas/Results/
+
+# Large result exports
+*.csv
+
+# Datasets (use symlinks or download separately)
+data/nuscenes_mini/
+data/nusc_new/
+data/nuscenes/
+nuscenes/
+
+# Nested upstream git repos (vendor as submodules if needed)
+**/.git/
+
+# Demo / sample data
+**/example_data/
+assets/demo.gif
+demo/data/
+
+# IDE
+.idea/
+.vscode/
